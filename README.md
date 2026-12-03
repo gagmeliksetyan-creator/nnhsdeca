@@ -18,3 +18,7 @@ Easy things to change are near the top of the `<script>` section:
 - `STATEQ` – Tigers heading to States
 - `LEGACY` – the Tiger Legacy hall of fame
 - `INSTA` – Instagram photos for the States and Nationals walls
+
+## The app
+
+The site installs as an app (tiger icon on the home screen). Files: `manifest.webmanifest`, `sw.js`, and the `icons/` folder. Students tap **Install the app** at the bottom of any page for steps.

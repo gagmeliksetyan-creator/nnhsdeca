@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NNHS DECA//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NNHS DECA Deadlines
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nnhsdeca-20261103-0@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:NNHS DECA: Registration Due
+DESCRIPTION:Your event\, team\, $95 payment\, and permission slip all need to be done through ParentSquare\, plus the form posted on Schoology.
+END:VEVENT
+BEGIN:VEVENT
+UID:nnhsdeca-20261129-1@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:NNHS DECA: Prepared Event Review (Optional)
+DESCRIPTION:Want officers to look over your paper or slides before the real deadline? Send it to Zara Lookner by the end of the day.
+END:VEVENT
+BEGIN:VEVENT
+UID:nnhsdeca-20261206-2@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:NNHS DECA: Prepared Event Submission Due
+DESCRIPTION:Email Mr. Spear your written event (paper or slides) by 11:59 PM\, plus the Statement of Assurance signed by everyone on your team and Mr. Spear.
+END:VEVENT
+BEGIN:VEVENT
+UID:nnhsdeca-20261214-3@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:NNHS DECA: District Testing
+DESCRIPTION:Take your test on ONE of these days. You take it on your own\, but on the same day as your teammate. Book a time with Mr. Spear first.
+END:VEVENT
+BEGIN:VEVENT
+UID:nnhsdeca-20270106-4@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:NNHS DECA: Districts: Day One
+DESCRIPTION:You and your teammate compete on Jan 6 or Jan 7 at Babson College (231 Forest St.\, Wellesley\, MA 02457).
+LOCATION:Babson College\, 231 Forest St\, Wellesley\, MA 02457
+END:VEVENT
+BEGIN:VEVENT
+UID:nnhsdeca-20270107-5@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:NNHS DECA: Districts: Day Two
+DESCRIPTION:You and your teammate compete on Jan 7 or Jan 6 at Babson College (231 Forest St.\, Wellesley\, MA 02457).
+LOCATION:Babson College\, 231 Forest St\, Wellesley\, MA 02457
+END:VEVENT
+BEGIN:VEVENT
+UID:nnhsdeca-20270314-6@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:NNHS DECA: MA DECA State Conference
+DESCRIPTION:Westin Boston Seaport District\, 425 Summer St\, Boston. For members who qualify at Districts.
+END:VEVENT
+BEGIN:VEVENT
+UID:nnhsdeca-20270417-7@nnhsdeca
+DTSTAMP:20261206T234924Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270421
+SUMMARY:NNHS DECA: ICDC 2027 (Nationals)
+DESCRIPTION:Anaheim Convention Center\, Anaheim\, CA. For members who qualify at States.
+END:VEVENT
+END:VCALENDAR
